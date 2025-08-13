@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EPharmaSystem>
+    <!-- User Interface Layer -->
+    <UILayer>
+        <Portal type="Customer">
+            <Features>
+                <Feature>Browse Medicines</Feature>
+                <Feature>Shopping Cart</Feature>
+                <Feature>Order Management</Feature>
+                <Feature>Profile Management</Feature>
+                <Feature>Prescription Upload</Feature>
+                <Feature>AI Chatbot Interface</Feature>
+            </Features>
+        </Portal>
+        <Portal type="Admin">
+            <Features>
+                <Feature>Medicine Management</Feature>
+                <Feature>Order Processing</Feature>
+                <Feature>User Management</Feature>
+                <Feature>Analytics Dashboard</Feature>
+                <Feature>Inventory Control</Feature>
+                <Feature>Prescription Approval</Feature>
+            </Features>
+        </Portal>
+    </UILayer>
+
+    <!-- Security Layer -->
+    <SecurityLayer>
+        <Component>JWT Authentication</Component>
+        <Component>Role-based Authorization</Component>
+        <Component>API Gateway</Component>
+        <Component>CORS Protection</Component>
+    </SecurityLayer>
+
+    <!-- Application Layer -->
+    <ApplicationLayer>
+        <Services>
+            <Service name="OrderManagement">
+                <Endpoints>
+                    <Endpoint>/api/orders</Endpoint>
+                    <Endpoint>/api/orders/tracking</Endpoint>
+                    <Endpoint>/api/orders/history</Endpoint>
+                </Endpoints>
+            </Service>
+            <Service name="MedicineManagement">
+                <Endpoints>
+                    <Endpoint>/api/medicines</Endpoint>
+                    <Endpoint>/api/medicines/categories</Endpoint>
+                    <Endpoint>/api/medicines/inventory</Endpoint>
+                </Endpoints>
+            </Service>
+            <Service name="UserManagement">
+                <Endpoints>
+                    <Endpoint>/api/users</Endpoint>
+                    <Endpoint>/api/auth</Endpoint>
+                    <Endpoint>/api/profile</Endpoint>
+                </Endpoints>
+            </Service>
+            <Service name="CartManagement">
+                <Endpoints>
+                    <Endpoint>/api/cart</Endpoint>
+                    <Endpoint>/api/checkout</Endpoint>
+                </Endpoints>
+            </Service>
+            <Service name="PaymentProcessing">
+                <Endpoints>
+                    <Endpoint>/api/payments</Endpoint>
+                    <Endpoint>/api/payments/verify</Endpoint>
+                </Endpoints>
+            </Service>
+        </Services>
+    </ApplicationLayer>
+
+    <!-- AI Services Layer -->
+    <AIServicesLayer>
+        <Service name="RecommendationEngine">
+            <Features>
+                <Feature>Product Recommendations</Feature>
+                <Feature>Personalized Suggestions</Feature>
+            </Features>
+        </Service>
+        <Service name="Chatbot">
+            <Features>
+                <Feature>Customer Support</Feature>
+                <Feature>FAQ Handling</Feature>
+                <Feature>Order Assistance</Feature>
+            </Features>
+        </Service>
+        <Service name="FraudDetection">
+            <Features>
+                <Feature>Order Verification</Feature>
+                <Feature>Payment Validation</Feature>
+            </Features>
+        </Service>
+        <Service name="OCR">
+            <Features>
+                <Feature>Prescription Reading</Feature>
+                <Feature>Document Validation</Feature>
+            </Features>
+        </Service>
+    </AIServicesLayer>
+
+    <!-- Data Layer -->
+    <DataLayer>
+        <Database type="MySQL">
+            <Tables>
+                <Table>medicines</Table>
+                <Table>users</Table>
+                <Table>orders</Table>
+                <Table>cart</Table>
+                <Table>prescriptions</Table>
+                <Table>payments</Table>
+            </Tables>
+        </Database>
+        <Storage type="Blob">
+            <Contents>
+                <Content>Prescription Images</Content>
+                <Content>Medicine Images</Content>
+                <Content>System Logs</Content>
+            </Contents>
+        </Storage>
+        <Warehouse type="Analytics">
+            <Data>
+                <Type>Sales Analytics</Type>
+                <Type>User Behavior</Type>
+                <Type>Inventory Reports</Type>
+            </Data>
+        </Warehouse>
+    </DataLayer>
+
+    <!-- Infrastructure Layer -->
+    <InfrastructureLayer>
+        <Component name="Cloud">
+            <Service>Web Hosting</Service>
+            <Service>Database Service</Service>
+            <Service>Storage Service</Service>
+            <Service>AI Services</Service>
+        </Component>
+        <Component name="DevOps">
+            <Tool>CI/CD Pipeline</Tool>
+            <Tool>Monitoring</Tool>
+            <Tool>Logging</Tool>
+            <Tool>Backup System</Tool>
+        </Component>
+    </InfrastructureLayer>
+
+    <!-- System Requirements -->
+    <SystemRequirements>
+        <Requirement type="Frontend">Angular</Requirement>
+        <Requirement type="Backend">Node.js/Express.js</Requirement>
+        <Requirement type="Database">MySQL</Requirement>
+        <Requirement type="Authentication">JWT</Requirement>
+        <Requirement type="Cloud">AWS/Azure/GCP</Requirement>
+    </SystemRequirements>
+</EPharmaSystem>
